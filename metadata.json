@@ -1,0 +1,8 @@
+{
+  "name": "Gosberton Breakers",
+  "description": "Premium scrap car services and quality recycled automotive parts in Spalding, Lincolnshire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

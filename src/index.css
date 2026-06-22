@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;600&family=JetBrains+Mono:wght@600&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Sora", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-breaker-orange: #D95D22;
+  --color-deep-slate: #111827;
+  --color-industrial-gray: #4B5563;
+  --color-surface-off-white: #F9F8F6;
+  --color-success-green: #059669;
+
+  --radius-industrial: 0.25rem;
+  --radius-xl: 0.75rem;
+}
+
+@layer utilities {
+  .industrial-shadow {
+    box-shadow: 4px 4px 0px 0px #111827;
+  }
+  .industrial-shadow-hover {
+    transition: all 0.2s ease;
+  }
+  .industrial-shadow-hover:hover {
+    box-shadow: 6px 6px 0px 0px #111827;
+    transform: translate(-2px, -2px);
+  }
+  .dot-grid {
+    background-image: radial-gradient(#D95D22 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
+
+body {
+  @apply bg-surface-off-white text-deep-slate antialiased font-sans;
+}
+
+h1, h2, h3, h4 {
+  @apply font-headline;
+}
+
+.label-caps {
+  @apply font-mono text-xs uppercase tracking-wider;
+}
